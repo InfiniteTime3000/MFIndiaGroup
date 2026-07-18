@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Inter, sans-serif;
+    background-color: #f8fafc;
+    color: #1d293d;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+section {
+    @apply mx-auto max-w-screen-2xl px-6;
+}
+
+button {
+    cursor: pointer;
+}
